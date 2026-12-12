@@ -7,7 +7,7 @@
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://rafirobotique.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rafirobotique.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rafirobotique.com/"/>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
 
   <url>
@@ -16,7 +16,7 @@
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://rafirobotique.com/services/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rafirobotique.com/en/services/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rafirobotique.com/services/"/>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
 
   <url>
@@ -25,7 +25,7 @@
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://rafirobotique.com/realisations/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rafirobotique.com/en/projects/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rafirobotique.com/realisations/"/>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
 
   <url>
@@ -34,7 +34,7 @@
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://rafirobotique.com/contact/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rafirobotique.com/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rafirobotique.com/contact/"/>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
 
   <url>
@@ -43,7 +43,7 @@
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://rafirobotique.com/a-propos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rafirobotique.com/en/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rafirobotique.com/a-propos/"/>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
 
   <url>
@@ -52,7 +52,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://rafirobotique.com/"/>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://rafirobotique.com/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rafirobotique.com/"/>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
 
   <url>
@@ -61,7 +61,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://rafirobotique.com/services/"/>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://rafirobotique.com/services/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rafirobotique.com/services/"/>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
 
   <url>
@@ -70,7 +70,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://rafirobotique.com/realisations/"/>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://rafirobotique.com/realisations/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rafirobotique.com/realisations/"/>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
 
   <url>
@@ -79,7 +79,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://rafirobotique.com/contact/"/>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://rafirobotique.com/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rafirobotique.com/contact/"/>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
 
   <url>
@@ -88,7 +88,25 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://rafirobotique.com/a-propos/"/>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://rafirobotique.com/a-propos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rafirobotique.com/a-propos/"/>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+
+  <url>
+    <loc>https://rafirobotique.com/defense/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rafirobotique.com/defense/"/>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://rafirobotique.com/defense/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rafirobotique.com/en/defense/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rafirobotique.com/defense/"/>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+
+  <url>
+    <loc>https://rafirobotique.com/en/defense/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rafirobotique.com/defense/"/>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://rafirobotique.com/defense/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rafirobotique.com/en/defense/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rafirobotique.com/defense/"/>
+    <lastmod>2026-12-12</lastmod>
   </url>
 
 </urlset>

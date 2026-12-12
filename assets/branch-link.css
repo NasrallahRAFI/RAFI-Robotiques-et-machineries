@@ -1,0 +1,51 @@
+/* Shared by the home page and the independently styled interior pages. */
+.site-header .branch-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 11px;
+  min-height: 36px;
+  border-radius: 5px;
+  color: white;
+  background: #142234;
+  font: 600 13px/1 var(--font-display, sans-serif);
+  white-space: nowrap;
+  transition: background-color .25s;
+}
+.site-header .branch-link--mobile { display: none; }
+.branch-link span {
+  color: #ffca87;
+  font-size: 10px;
+  letter-spacing: .065em;
+  text-transform: uppercase;
+}
+.branch-link b { font-weight: 500; }
+.site-header .branch-link:hover { background: #273f5e; }
+.site-header .branch-link:focus-visible { outline: 2px solid #0062e3; outline-offset: 3px; }
+@media (max-width: 960px) {
+  .site-header .header-inner .desktop-nav { gap: 15px; margin-right: 16px; }
+  .site-header .header-inner .header-actions { gap: 10px; }
+}
+@media (max-width: 760px) {
+  .site-header .branch-link--mobile { display: inline-flex; }
+}
+@media (max-width: 850px) and (min-width: 761px), (max-width: 540px) {
+  .site-header .branch-link b { display: none; }
+}
+@media (max-width: 480px) {
+  .site-header .header-inner.container { width: calc(100% - 24px); }
+  .site-header .header-inner .header-actions { gap: 6px; }
+  .site-header .header-actions .locale { gap: 0; }
+  .site-header .branch-link { gap: 4px; padding-inline: 7px; }
+  .site-header .header-actions .menu-toggle { padding-inline: 5px; }
+}
+/* Interior pages force their logo rules with !important. */
+@media (max-width: 414px) {
+  .site-header .logo-mark .logo-icon { display: none !important; }
+  .site-header .logo-mark .logo-brand-title { font-size: .94rem !important; }
+}
+@media (max-width: 354px) {
+  .site-header .logo-mark .logo-brand-title { font-size: .83rem !important; }
+  .site-header .logo-mark .logo-brand-sub { gap: 3px !important; }
+  .site-header .branch-link svg { display: none; }
+}

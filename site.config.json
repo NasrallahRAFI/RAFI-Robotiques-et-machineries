@@ -101,6 +101,8 @@
     { "path": "/en/projects/", "sourceFile": "en/projects/index.html", "lang": "en", "alternates": [{ "hreflang": "en", "path": "/en/projects/" }, { "hreflang": "fr", "path": "/realisations/" }, { "hreflang": "fr-MA", "path": "/realisations/" }, { "hreflang": "x-default", "path": "/realisations/" }] },
     { "path": "/en/contact/", "sourceFile": "en/contact/index.html", "lang": "en", "alternates": [{ "hreflang": "en", "path": "/en/contact/" }, { "hreflang": "fr", "path": "/contact/" }, { "hreflang": "fr-MA", "path": "/contact/" }, { "hreflang": "x-default", "path": "/contact/" }] },
     { "path": "/en/about/", "sourceFile": "en/about/index.html", "lang": "en", "alternates": [{ "hreflang": "en", "path": "/en/about/" }, { "hreflang": "fr", "path": "/a-propos/" }, { "hreflang": "fr-MA", "path": "/a-propos/" }, { "hreflang": "x-default", "path": "/a-propos/" }] },
+    { "path": "/defense/", "sourceFile": "defense/index.html", "lang": "fr", "alternates": [{ "hreflang": "fr", "path": "/defense/" }, { "hreflang": "fr-MA", "path": "/defense/" }, { "hreflang": "en", "path": "/en/defense/" }, { "hreflang": "x-default", "path": "/defense/" }] },
+    { "path": "/en/defense/", "sourceFile": "en/defense/index.html", "lang": "en", "alternates": [{ "hreflang": "fr", "path": "/defense/" }, { "hreflang": "fr-MA", "path": "/defense/" }, { "hreflang": "en", "path": "/en/defense/" }, { "hreflang": "x-default", "path": "/defense/" }] },
     { "path": "/en/a-propos/", "sourceFile": "en/a-propos/index.html", "lang": "en", "indexable": false },
     { "path": "/en/realisations/", "sourceFile": "en/realisations/index.html", "lang": "en", "indexable": false }
   ]

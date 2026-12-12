@@ -7,7 +7,7 @@ const origin = 'https://rafirobotique.com';
 const baseUrlArg = process.argv.find((argument) => argument.startsWith('--base-url='));
 const fetchOrigin = (baseUrlArg?.slice('--base-url='.length) || 'http://localhost:4321').replace(/\/$/, '');
 const failures = [];
-const expectedCanonicalPaths = new Set(['/','/services/','/realisations/','/contact/','/a-propos/','/en/','/en/services/','/en/projects/','/en/contact/','/en/about/']);
+const expectedCanonicalPaths = new Set(['/','/services/','/realisations/','/contact/','/a-propos/','/en/','/en/services/','/en/projects/','/en/contact/','/en/about/','/defense/','/en/defense/']);
 
 function fail(message) { failures.push(message); }
 function walk(dir) {

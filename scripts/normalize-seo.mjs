@@ -8,6 +8,7 @@ const origin = 'https://rafirobotique.com';
 const staticImage = `${origin}/assets/images/logo/rafi-mark-static.png`;
 
 const routePairs = {
+  '/defense/': { fr: '/defense/', en: '/en/defense/' },
   '/': { fr: '/', en: '/en/' },
   '/services/': { fr: '/services/', en: '/en/services/' },
   '/realisations/': { fr: '/realisations/', en: '/en/projects/' },
@@ -36,6 +37,8 @@ function routeFor(file) {
   if (relative === 'en/projects/index.html' || relative === 'en/realisations/index.html') return '/en/projects/';
   if (relative === 'en/contact/index.html') return '/en/contact/';
   if (relative === 'en/about/index.html' || relative === 'en/a-propos/index.html') return '/en/about/';
+  if (relative === 'defense/index.html') return '/defense/';
+  if (relative === 'en/defense/index.html') return '/en/defense/';
   throw new Error(`No route mapping for ${relative}`);
 }
 
